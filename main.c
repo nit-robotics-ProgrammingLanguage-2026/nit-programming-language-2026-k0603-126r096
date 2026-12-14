@@ -18,3 +18,7 @@ int main(void)
     for (i = 1; i <= n; i++) {
         sum += i;
     }
+
+    printf("%lld", sum);
+    return 0;
+}
